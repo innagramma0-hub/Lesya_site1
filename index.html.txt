@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Леся Українка</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+            padding: 40px;
+        }
+        img {
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #0066cc;
+            text-decoration: none;
+            border: 2px solid #0066cc;
+            padding: 10px 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background-color: #0066cc;
+            color: white;
+        }
+        p {
+            max-width: 600px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Леся Українка</h1>
+    <img src="lesya.jpg" alt="Леся Українка">
+    <p><strong>Леся Українка</strong> — видатна українська поетеса, драматург і перекладачка. 
+       Її творчість пронизана любов’ю до рідного краю, боротьбою за волю духу та незламною вірою в майбутнє.</p>
+    <a href="virsh.html">Читати вірш «Contra spem spero!»</a>
+</body>
+</html>

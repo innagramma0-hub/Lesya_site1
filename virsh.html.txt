@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contra spem spero! — Леся Українка</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #fffef7;
+            max-width: 700px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #0066cc;
+            text-decoration: none;
+            border: 1px solid #0066cc;
+            padding: 8px 16px;
+            border-radius: 8px;
+        }
+        a:hover {
+            background-color: #0066cc;
+            color: white;
+        }
+        h1 {
+            text-align: center;
+        }
+        pre {
+            white-space: pre-wrap;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>«Contra spem spero!»</h1>
+    <p><strong>Леся Українка</strong></p>
+    <pre>
+Гетьте, думи, ви, хмари осінні!
+То ж тепера весна золота!
+Чи то так у жалю, в голосінні
+Проминуть молодії літа?
+
+Ні, я хочу крізь сльози сміятись,
+Серед лиха співати пісні,
+Без надії таки сподіватись,
+Жити хочу! Геть, думи сумні!
+    </pre>
+
+    <a href="index.html">⬅ Назад на головну</a>
+</body>
+</html>
